@@ -1,0 +1,13 @@
+name: ci
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - name: Baseline eval is reproducible (EVAL.md unchanged)
+        run: npm run eval >/dev/null && git diff --exit-code EVAL.md

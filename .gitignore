@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+*.log
+eval-llm-result.json
+.env

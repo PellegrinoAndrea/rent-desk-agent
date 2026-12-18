@@ -1,0 +1,8 @@
+{
+  "name": "rent-desk-agent",
+  "version": "0.1.0",
+  "description": "Tool-use agent for a small landlord's tenant questions on a synthetic ledger: read-only tools, grounding gate, escalation, offline tests and an evaluation. Zero dependencies.",
+  "license": "MIT",
+  "scripts": { "eval": "node src/eval.js", "eval:llm": "node src/eval-llm.js", "demo": "node src/demo.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" }
+}
